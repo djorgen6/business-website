@@ -1,24 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | Tech Twins</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Tech Twins</title>
+  <meta name="description" content="Meet Daniel Jorgensen, the person behind Tech Twins.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="index.html"><span class="brand-mark">TT</span><span>TECH <b>TWINS</b></span></a>
-    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="nav-links" id="nav-links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a class="active" href="contact.html">Contact</a></nav>
-    <a class="header-cta" href="mailto:jorgensen.daniel.us@gmail.com">Email me <span>↗</span></a>
+  <header>
+    <a class="brand" href="index.html">Tech <span>Twins</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </header>
-  <main class="inner-page">
-    <section class="contact-heading"><p class="eyebrow">LET'S TALK</p><h1>How can I <em>help?</em></h1><p>Have a device to set up or a technology issue you'd like help with? Get in touch and tell me a little about it.</p></section>
-    <section class="contact-grid">
-      <a class="contact-card" href="tel:+19519707271"><span class="contact-label">CALL OR TEXT</span><strong>(951) 970-7271</strong><span class="contact-action">Give me a call or send a text ↗</span></a>
-      <a class="contact-card" href="mailto:jorgensen.daniel.us@gmail.com"><span class="contact-label">EMAIL</span><strong>jorgensen.daniel.us@gmail.com</strong><span class="contact-action">Send me an email ↗</span></a>
-      <div class="contact-card"><span class="contact-label">SERVICE AREA</span><strong>Southwest Riverside County</strong><span class="contact-action">Murrieta · Menifee · Temecula · Surrounding areas</span></div>
+
+  <main>
+    <section>
+      <div class="wrap about">
+        <div class="photo">
+          DJ
+          <img src="images/daniel.jpg" alt="Daniel Jorgensen" onerror="this.style.display='none'">
+        </div>
+        <div>
+          <h2>Hi, I'm Daniel Jorgensen</h2>
+          <p>I'm a California Baptist University graduate with a bachelor's degree in Cybersecurity. I enjoy working with technology, troubleshooting problems, and helping people get their devices set up.</p>
+          <p>I started Tech Twins to offer straightforward, reliable help to people in my local community. My goal is to make technology easier and take the frustration out of getting things working.</p>
+        </div>
+      </div>
     </section>
-    <p class="contact-small">When reaching out, feel free to include the device or issue you need help with. I can let you know whether it's something I offer.</p>
   </main>
-  <footer class="site-footer"><a class="footer-brand" href="index.html">TECH <b>TWINS</b></a><span>Local home technology help</span><span>© <span id="year"></span> Tech Twins</span></footer>
-</body></html>
+
+  <footer>
+    <div class="wrap">&copy; <span id="year">2026</span> Tech Twins</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

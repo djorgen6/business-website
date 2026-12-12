@@ -23,7 +23,8 @@ body {
   flex-direction: column;
 }
 
-main { flex: 1; }
+main { flex: 1; display: flex; flex-direction: column; }
+main > section { width: 100%; }
 
 a { color: var(--blue); }
 
@@ -93,7 +94,27 @@ p { margin-bottom: 14px; }
 .btn.outline:hover { background: var(--navy); color: #fff; }
 
 /* Hero */
-.hero { background: var(--light); text-align: center; padding: 84px 0; }
+.hero {
+  background: var(--light);
+  text-align: center;
+  padding: 84px 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero .wrap { width: 100%; }
+
+.social { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); }
+.social span {
+  background: var(--light);
+  color: var(--blue);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-left: 8px;
+}
 
 /* Cards */
 .cards {
@@ -104,19 +125,20 @@ p { margin-bottom: 14px; }
 .card {
   background: #fff;
   border: 1px solid var(--border);
+  border-top: 5px solid var(--orange);
   border-radius: 14px;
   padding: 26px;
+  box-shadow: 0 4px 14px rgba(20, 40, 75, 0.08);
+}
+.card h3 {
+  font-size: 1.25rem;
+  padding-bottom: 12px;
+  margin-bottom: 6px;
+  border-bottom: 2px solid var(--light);
 }
 .card ul { list-style: none; }
-.card li { padding: 5px 0 5px 20px; position: relative; color: var(--muted); }
-.card li::before {
-  content: "";
-  position: absolute;
-  left: 0; top: 14px;
-  width: 8px; height: 8px;
-  border-radius: 50%;
-  background: var(--orange);
-}
+.card li { padding: 9px 0; color: var(--text); border-bottom: 1px solid var(--light); }
+.card li:last-child { border-bottom: none; }
 .note { text-align: center; color: var(--muted); margin-top: 32px; }
 
 /* About */
